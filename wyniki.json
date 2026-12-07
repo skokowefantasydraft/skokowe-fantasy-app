@@ -1,8 +1,8 @@
 {
  "format": 1,
  "season": "Sezon 2026/27",
- "generated_at": "2026-11-30T15:57:00",
- "published_at": "2026-11-30T15:57:00",
+ "generated_at": "2026-12-07T09:18:43",
+ "published_at": "2026-12-07T09:18:43",
  "players": [
   {
    "id": 1,
@@ -153,6 +153,13 @@
    "surname": "FRANTZ",
    "given": "Tate",
    "nsa": "USA"
+  },
+  "70": {
+   "id": 70,
+   "name": "Karl Geiger",
+   "surname": "GEIGER",
+   "given": "Karl",
+   "nsa": "GER"
   },
   "40": {
    "id": 40,
@@ -406,6 +413,20 @@
    "given": "Philipp",
    "nsa": "GER"
   },
+  "68": {
+   "id": 68,
+   "name": "Luca Roth",
+   "surname": "ROTH",
+   "given": "Luca",
+   "nsa": "GER"
+  },
+  "71": {
+   "id": 71,
+   "name": "Szymon Sarniak",
+   "surname": "SARNIAK",
+   "given": "Szymon",
+   "nsa": "POL"
+  },
   "34": {
    "id": 34,
    "name": "Yukiya Sato",
@@ -490,6 +511,20 @@
    "given": "Pawel",
    "nsa": "POL"
   },
+  "74": {
+   "id": 74,
+   "name": "Dimitrij Wassiliew",
+   "surname": "WASSILIEW",
+   "given": "Dimitrij",
+   "nsa": "KAZ"
+  },
+  "69": {
+   "id": 69,
+   "name": "Kamil Waszek",
+   "surname": "WASZEK",
+   "given": "Kamil",
+   "nsa": "POL"
+  },
   "15": {
    "id": 15,
    "name": "Andreas Wellinger",
@@ -518,12 +553,26 @@
    "given": "Raffael",
    "nsa": "AUT"
   },
+  "72": {
+   "id": 72,
+   "name": "Aleksander Zniszczol",
+   "surname": "ZNISZCZOL",
+   "given": "Aleksander",
+   "nsa": "POL"
+  },
   "21": {
    "id": 21,
    "name": "Vladimir Zografski",
    "surname": "ZOGRAFSKI",
    "given": "Vladimir",
    "nsa": "BUL"
+  },
+  "73": {
+   "id": 73,
+   "name": "Piotr Zyla",
+   "surname": "ZYLA",
+   "given": "Piotr",
+   "nsa": "POL"
   }
  },
  "weekends": [
@@ -5747,21 +5796,2703 @@
     "rounds": null,
     "based_on": 1
    }
+  },
+  {
+   "id": 3,
+   "seq": 3,
+   "name": "Wisła 26/27",
+   "start_date": "2026-12-05",
+   "startlist_size": null,
+   "comps": [
+    {
+     "id": 5,
+     "title": "Wisła 26/27 sobota",
+     "kind": "ind",
+     "hill": "large",
+     "date": "2026-12-05",
+     "place": "Wisła",
+     "codex": "319",
+     "cycles": [],
+     "cancelled": false,
+     "has_results": true,
+     "counts_general": true,
+     "scoring": true,
+     "players": {
+      "1": {
+       "points": 74.0,
+       "computed_points": 74.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 43,
+         "rank": 3,
+         "status": "OK",
+         "base": 30.0,
+         "multiplier": 2,
+         "points": 60.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 2,
+         "rank": 17,
+         "status": "OK",
+         "base": 14.0,
+         "multiplier": 1,
+         "points": 14.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 55,
+         "rank": 40,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 52,
+         "rank": 44,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "3": {
+       "points": 65.0,
+       "computed_points": 65.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 25,
+         "rank": 4,
+         "status": "OK",
+         "base": 27.0,
+         "multiplier": 2,
+         "points": 54.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 8,
+         "rank": 20,
+         "status": "OK",
+         "base": 11.0,
+         "multiplier": 1,
+         "points": 11.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 29,
+         "rank": 46,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 28,
+         "rank": 36,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "4": {
+       "points": 70.0,
+       "computed_points": 70.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": "BENCH",
+       "entries": [
+        {
+         "jumper_id": 19,
+         "rank": 14,
+         "status": "OK",
+         "base": 17.0,
+         "multiplier": 2,
+         "points": 34.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 3,
+         "rank": 11,
+         "status": "OK",
+         "base": 20.0,
+         "multiplier": 1,
+         "points": 20.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 27,
+         "rank": 27,
+         "status": "OK",
+         "base": 4.0,
+         "multiplier": 1,
+         "points": 4.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 21,
+         "rank": 34,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 36,
+         "rank": 19,
+         "status": "OK",
+         "base": 12.0,
+         "multiplier": 1,
+         "points": 12.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 5,
+         "rank": 41,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "5": {
+       "points": 23.0,
+       "computed_points": 23.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": "BENCH",
+       "entries": [
+        {
+         "jumper_id": 50,
+         "rank": 22,
+         "status": "OK",
+         "base": 9.0,
+         "multiplier": 2,
+         "points": 18.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 26,
+         "rank": 29,
+         "status": "OK",
+         "base": 2.0,
+         "multiplier": 1,
+         "points": 2.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 56,
+         "rank": 28,
+         "status": "OK",
+         "base": 3.0,
+         "multiplier": 1,
+         "points": 3.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 68,
+         "rank": 33,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 69,
+         "rank": 47,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 4,
+         "rank": null,
+         "status": "DNS",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": false
+        }
+       ]
+      },
+      "6": {
+       "points": 56.0,
+       "computed_points": 56.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 9,
+         "rank": 12,
+         "status": "OK",
+         "base": 19.0,
+         "multiplier": 2,
+         "points": 38.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 51,
+         "rank": 13,
+         "status": "OK",
+         "base": 18.0,
+         "multiplier": 1,
+         "points": 18.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 33,
+         "rank": 35,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 58,
+         "rank": 37,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "7": {
+       "points": 71.0,
+       "computed_points": 71.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 7,
+         "rank": 5,
+         "status": "OK",
+         "base": 26.0,
+         "multiplier": 2,
+         "points": 52.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 20,
+         "rank": 25,
+         "status": "OK",
+         "base": 6.0,
+         "multiplier": 1,
+         "points": 6.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 32,
+         "rank": 18,
+         "status": "OK",
+         "base": 13.0,
+         "multiplier": 1,
+         "points": 13.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 34,
+         "rank": 43,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "8": {
+       "points": 115.0,
+       "computed_points": 115.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 38,
+         "rank": 2,
+         "status": "OK",
+         "base": 35.0,
+         "multiplier": 1,
+         "points": 35.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 14,
+         "rank": 1,
+         "status": "OK",
+         "base": 40.0,
+         "multiplier": 2,
+         "points": 80.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 49,
+         "rank": 49,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 44,
+         "rank": 50,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "9": {
+       "points": 70.0,
+       "computed_points": 70.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 40,
+         "rank": 16,
+         "status": "OK",
+         "base": 15.0,
+         "multiplier": 1,
+         "points": 15.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 37,
+         "rank": 10,
+         "status": "OK",
+         "base": 21.0,
+         "multiplier": 2,
+         "points": 42.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 22,
+         "rank": 23,
+         "status": "OK",
+         "base": 8.0,
+         "multiplier": 1,
+         "points": 8.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 45,
+         "rank": 26,
+         "status": "OK",
+         "base": 5.0,
+         "multiplier": 1,
+         "points": 5.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "10": {
+       "points": 90.0,
+       "computed_points": 90.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 1,
+         "rank": 6,
+         "status": "OK",
+         "base": 25.0,
+         "multiplier": 2,
+         "points": 50.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 39,
+         "rank": 7,
+         "status": "OK",
+         "base": 24.0,
+         "multiplier": 1,
+         "points": 24.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 12,
+         "rank": 15,
+         "status": "OK",
+         "base": 16.0,
+         "multiplier": 1,
+         "points": 16.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 53,
+         "rank": 45,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "11": {
+       "points": 74.0,
+       "computed_points": 74.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 13,
+         "rank": 9,
+         "status": "OK",
+         "base": 22.0,
+         "multiplier": 2,
+         "points": 44.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 31,
+         "rank": 8,
+         "status": "OK",
+         "base": 23.0,
+         "multiplier": 1,
+         "points": 23.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 74,
+         "rank": null,
+         "status": "DNS",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": false
+        },
+        {
+         "jumper_id": 48,
+         "rank": 24,
+         "status": "OK",
+         "base": 7.0,
+         "multiplier": 1,
+         "points": 7.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      }
+     },
+     "results": [
+      {
+       "jumper_id": 14,
+       "rank": 1,
+       "status": "OK",
+       "total": 299.6,
+       "team": null,
+       "note": null,
+       "points": 40,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 38,
+       "rank": 2,
+       "status": "OK",
+       "total": 297.8,
+       "team": null,
+       "note": null,
+       "points": 35,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 43,
+       "rank": 3,
+       "status": "OK",
+       "total": 296.2,
+       "team": null,
+       "note": null,
+       "points": 30,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 25,
+       "rank": 4,
+       "status": "OK",
+       "total": 291.2,
+       "team": null,
+       "note": null,
+       "points": 27,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 7,
+       "rank": 5,
+       "status": "OK",
+       "total": 291.1,
+       "team": null,
+       "note": null,
+       "points": 26,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 1,
+       "rank": 6,
+       "status": "OK",
+       "total": 288.0,
+       "team": null,
+       "note": null,
+       "points": 25,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 39,
+       "rank": 7,
+       "status": "OK",
+       "total": 285.9,
+       "team": null,
+       "note": null,
+       "points": 24,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 31,
+       "rank": 8,
+       "status": "OK",
+       "total": 284.9,
+       "team": null,
+       "note": null,
+       "points": 23,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 13,
+       "rank": 9,
+       "status": "OK",
+       "total": 284.0,
+       "team": null,
+       "note": null,
+       "points": 22,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 37,
+       "rank": 10,
+       "status": "OK",
+       "total": 283.4,
+       "team": null,
+       "note": null,
+       "points": 21,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 3,
+       "rank": 11,
+       "status": "OK",
+       "total": 279.8,
+       "team": null,
+       "note": null,
+       "points": 20,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 9,
+       "rank": 12,
+       "status": "OK",
+       "total": 279.3,
+       "team": null,
+       "note": null,
+       "points": 19,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 51,
+       "rank": 13,
+       "status": "OK",
+       "total": 279.1,
+       "team": null,
+       "note": null,
+       "points": 18,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 19,
+       "rank": 14,
+       "status": "OK",
+       "total": 276.6,
+       "team": null,
+       "note": null,
+       "points": 17,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 12,
+       "rank": 15,
+       "status": "OK",
+       "total": 276.4,
+       "team": null,
+       "note": null,
+       "points": 16,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 40,
+       "rank": 16,
+       "status": "OK",
+       "total": 272.5,
+       "team": null,
+       "note": null,
+       "points": 15,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 2,
+       "rank": 17,
+       "status": "OK",
+       "total": 272.1,
+       "team": null,
+       "note": null,
+       "points": 14,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 32,
+       "rank": 18,
+       "status": "OK",
+       "total": 271.8,
+       "team": null,
+       "note": null,
+       "points": 13,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 36,
+       "rank": 19,
+       "status": "OK",
+       "total": 268.8,
+       "team": null,
+       "note": null,
+       "points": 12,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 8,
+       "rank": 20,
+       "status": "OK",
+       "total": 268.7,
+       "team": null,
+       "note": null,
+       "points": 11,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 15,
+       "rank": 21,
+       "status": "OK",
+       "total": 267.1,
+       "team": null,
+       "note": null,
+       "points": 10,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 50,
+       "rank": 22,
+       "status": "OK",
+       "total": 267.0,
+       "team": null,
+       "note": null,
+       "points": 9,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 22,
+       "rank": 23,
+       "status": "OK",
+       "total": 265.3,
+       "team": null,
+       "note": null,
+       "points": 8,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 48,
+       "rank": 24,
+       "status": "OK",
+       "total": 264.9,
+       "team": null,
+       "note": null,
+       "points": 7,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 20,
+       "rank": 25,
+       "status": "OK",
+       "total": 263.2,
+       "team": null,
+       "note": null,
+       "points": 6,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 45,
+       "rank": 26,
+       "status": "OK",
+       "total": 263.1,
+       "team": null,
+       "note": null,
+       "points": 5,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 27,
+       "rank": 27,
+       "status": "OK",
+       "total": 256.7,
+       "team": null,
+       "note": null,
+       "points": 4,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 56,
+       "rank": 28,
+       "status": "OK",
+       "total": 254.5,
+       "team": null,
+       "note": null,
+       "points": 3,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 26,
+       "rank": 29,
+       "status": "OK",
+       "total": 251.8,
+       "team": null,
+       "note": null,
+       "points": 2,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 72,
+       "rank": 30,
+       "status": "OK",
+       "total": 246.1,
+       "team": null,
+       "note": null,
+       "points": 1,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 54,
+       "rank": 31,
+       "status": "OK",
+       "total": 129.5,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 57,
+       "rank": 32,
+       "status": "OK",
+       "total": 129.2,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 68,
+       "rank": 33,
+       "status": "OK",
+       "total": 128.8,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 21,
+       "rank": 34,
+       "status": "OK",
+       "total": 128.1,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 33,
+       "rank": 35,
+       "status": "OK",
+       "total": 128.0,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 28,
+       "rank": 36,
+       "status": "OK",
+       "total": 127.2,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 58,
+       "rank": 37,
+       "status": "OK",
+       "total": 126.5,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 47,
+       "rank": 38,
+       "status": "OK",
+       "total": 125.4,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 10,
+       "rank": 39,
+       "status": "OK",
+       "total": 124.5,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 55,
+       "rank": 40,
+       "status": "OK",
+       "total": 124.0,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 5,
+       "rank": 41,
+       "status": "OK",
+       "total": 123.7,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 64,
+       "rank": 42,
+       "status": "OK",
+       "total": 122.7,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 34,
+       "rank": 43,
+       "status": "OK",
+       "total": 122.6,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 52,
+       "rank": 44,
+       "status": "OK",
+       "total": 122.0,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 53,
+       "rank": 45,
+       "status": "OK",
+       "total": 121.7,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 29,
+       "rank": 46,
+       "status": "OK",
+       "total": 121.5,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 69,
+       "rank": 47,
+       "status": "OK",
+       "total": 120.1,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 61,
+       "rank": 48,
+       "status": "OK",
+       "total": 119.8,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 49,
+       "rank": 49,
+       "status": "OK",
+       "total": 118.9,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 44,
+       "rank": 50,
+       "status": "OK",
+       "total": 117.4,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "Wisła 26/27 niedziela",
+     "kind": "ind",
+     "hill": "large",
+     "date": "2026-12-06",
+     "place": "Wisła",
+     "codex": null,
+     "cycles": [],
+     "cancelled": false,
+     "has_results": true,
+     "counts_general": true,
+     "scoring": true,
+     "players": {
+      "1": {
+       "points": 77.0,
+       "computed_points": 77.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 43,
+         "rank": 4,
+         "status": "OK",
+         "base": 27.0,
+         "multiplier": 2,
+         "points": 54.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 2,
+         "rank": 9,
+         "status": "OK",
+         "base": 22.0,
+         "multiplier": 1,
+         "points": 22.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 55,
+         "rank": 30,
+         "status": "OK",
+         "base": 1.0,
+         "multiplier": 1,
+         "points": 1.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 52,
+         "rank": 37,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "3": {
+       "points": 60.0,
+       "computed_points": 60.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 25,
+         "rank": 11,
+         "status": "OK",
+         "base": 20.0,
+         "multiplier": 2,
+         "points": 40.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 8,
+         "rank": 19,
+         "status": "OK",
+         "base": 12.0,
+         "multiplier": 1,
+         "points": 12.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 29,
+         "rank": 23,
+         "status": "OK",
+         "base": 8.0,
+         "multiplier": 1,
+         "points": 8.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 28,
+         "rank": 35,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "4": {
+       "points": 76.0,
+       "computed_points": 76.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": "BENCH",
+       "entries": [
+        {
+         "jumper_id": 19,
+         "rank": 14,
+         "status": "OK",
+         "base": 17.0,
+         "multiplier": 2,
+         "points": 34.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 3,
+         "rank": 10,
+         "status": "OK",
+         "base": 21.0,
+         "multiplier": 1,
+         "points": 21.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 27,
+         "rank": 22,
+         "status": "OK",
+         "base": 9.0,
+         "multiplier": 1,
+         "points": 9.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 21,
+         "rank": 24,
+         "status": "OK",
+         "base": 7.0,
+         "multiplier": 1,
+         "points": 7.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 36,
+         "rank": 26,
+         "status": "OK",
+         "base": 5.0,
+         "multiplier": 1,
+         "points": 5.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 5,
+         "rank": 32,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "5": {
+       "points": 30.0,
+       "computed_points": 30.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": "BENCH",
+       "entries": [
+        {
+         "jumper_id": 50,
+         "rank": 16,
+         "status": "OK",
+         "base": 15.0,
+         "multiplier": 2,
+         "points": 30.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 26,
+         "rank": 40,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 56,
+         "rank": 34,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 68,
+         "rank": 39,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 69,
+         "rank": null,
+         "status": "DNS",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": false
+        },
+        {
+         "jumper_id": 4,
+         "rank": 48,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "6": {
+       "points": 84.0,
+       "computed_points": 84.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 9,
+         "rank": 6,
+         "status": "OK",
+         "base": 25.0,
+         "multiplier": 2,
+         "points": 50.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 51,
+         "rank": 12,
+         "status": "OK",
+         "base": 19.0,
+         "multiplier": 1,
+         "points": 19.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 33,
+         "rank": 16,
+         "status": "OK",
+         "base": 15.0,
+         "multiplier": 1,
+         "points": 15.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 58,
+         "rank": 31,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "7": {
+       "points": 93.0,
+       "computed_points": 93.0,
+       "overridden": false,
+       "override_note": null,
+       "late": true,
+       "late_mode": "automatyczny (2. raz w sezonie): kapitan = pierwszy wybór w drafcie",
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 7,
+         "rank": 1,
+         "status": "OK",
+         "base": 40.0,
+         "multiplier": 2,
+         "points": 80.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 20,
+         "rank": 29,
+         "status": "OK",
+         "base": 2.0,
+         "multiplier": 1,
+         "points": 2.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 32,
+         "rank": 20,
+         "status": "OK",
+         "base": 11.0,
+         "multiplier": 1,
+         "points": 11.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 47,
+         "rank": 38,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "8": {
+       "points": 81.0,
+       "computed_points": 81.0,
+       "overridden": false,
+       "override_note": null,
+       "late": true,
+       "late_mode": "automatyczny (2. raz w sezonie): kapitan = pierwszy wybór w drafcie",
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 38,
+         "rank": 7,
+         "status": "OK",
+         "base": 24.0,
+         "multiplier": 2,
+         "points": 48.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 14,
+         "rank": 3,
+         "status": "OK",
+         "base": 30.0,
+         "multiplier": 1,
+         "points": 30.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 49,
+         "rank": 28,
+         "status": "OK",
+         "base": 3.0,
+         "multiplier": 1,
+         "points": 3.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 44,
+         "rank": 41,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "9": {
+       "points": 75.0,
+       "computed_points": 75.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 40,
+         "rank": 18,
+         "status": "OK",
+         "base": 13.0,
+         "multiplier": 1,
+         "points": 13.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 37,
+         "rank": 5,
+         "status": "OK",
+         "base": 26.0,
+         "multiplier": 2,
+         "points": 52.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 22,
+         "rank": 21,
+         "status": "OK",
+         "base": 10.0,
+         "multiplier": 1,
+         "points": 10.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 45,
+         "rank": 33,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "10": {
+       "points": 115.0,
+       "computed_points": 115.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 1,
+         "rank": 2,
+         "status": "OK",
+         "base": 35.0,
+         "multiplier": 2,
+         "points": 70.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 39,
+         "rank": 8,
+         "status": "OK",
+         "base": 23.0,
+         "multiplier": 1,
+         "points": 23.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 12,
+         "rank": 15,
+         "status": "OK",
+         "base": 16.0,
+         "multiplier": 1,
+         "points": 16.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 15,
+         "rank": 25,
+         "status": "OK",
+         "base": 6.0,
+         "multiplier": 1,
+         "points": 6.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      },
+      "11": {
+       "points": 18.0,
+       "computed_points": 18.0,
+       "overridden": false,
+       "override_note": null,
+       "late": false,
+       "late_mode": null,
+       "lineup_overridden": false,
+       "lineup_note": null,
+       "has_lineup": true,
+       "warnings": [],
+       "bonus": null,
+       "entries": [
+        {
+         "jumper_id": 31,
+         "rank": null,
+         "status": "DSQ",
+         "base": 0.0,
+         "multiplier": 2,
+         "points": 0.0,
+         "captain": true,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 73,
+         "rank": 46,
+         "status": "OK",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        },
+        {
+         "jumper_id": 74,
+         "rank": null,
+         "status": "DNS",
+         "base": 0.0,
+         "multiplier": 1,
+         "points": 0.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": false
+        },
+        {
+         "jumper_id": 48,
+         "rank": 13,
+         "status": "OK",
+         "base": 18.0,
+         "multiplier": 1,
+         "points": 18.0,
+         "captain": false,
+         "overridden": false,
+         "in_results": true
+        }
+       ]
+      }
+     },
+     "results": [
+      {
+       "jumper_id": 7,
+       "rank": 1,
+       "status": "OK",
+       "total": 309.4,
+       "team": null,
+       "note": null,
+       "points": 40,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 1,
+       "rank": 2,
+       "status": "OK",
+       "total": 301.2,
+       "team": null,
+       "note": null,
+       "points": 35,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 14,
+       "rank": 3,
+       "status": "OK",
+       "total": 297.4,
+       "team": null,
+       "note": null,
+       "points": 30,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 43,
+       "rank": 4,
+       "status": "OK",
+       "total": 296.2,
+       "team": null,
+       "note": null,
+       "points": 27,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 37,
+       "rank": 5,
+       "status": "OK",
+       "total": 293.3,
+       "team": null,
+       "note": null,
+       "points": 26,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 9,
+       "rank": 6,
+       "status": "OK",
+       "total": 290.4,
+       "team": null,
+       "note": null,
+       "points": 25,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 38,
+       "rank": 7,
+       "status": "OK",
+       "total": 285.6,
+       "team": null,
+       "note": null,
+       "points": 24,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 39,
+       "rank": 8,
+       "status": "OK",
+       "total": 284.7,
+       "team": null,
+       "note": null,
+       "points": 23,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 2,
+       "rank": 9,
+       "status": "OK",
+       "total": 283.9,
+       "team": null,
+       "note": null,
+       "points": 22,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 3,
+       "rank": 10,
+       "status": "OK",
+       "total": 283.0,
+       "team": null,
+       "note": null,
+       "points": 21,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 25,
+       "rank": 11,
+       "status": "OK",
+       "total": 280.9,
+       "team": null,
+       "note": null,
+       "points": 20,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 51,
+       "rank": 12,
+       "status": "OK",
+       "total": 277.5,
+       "team": null,
+       "note": null,
+       "points": 19,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 48,
+       "rank": 13,
+       "status": "OK",
+       "total": 276.1,
+       "team": null,
+       "note": null,
+       "points": 18,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 19,
+       "rank": 14,
+       "status": "OK",
+       "total": 275.9,
+       "team": null,
+       "note": null,
+       "points": 17,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 12,
+       "rank": 15,
+       "status": "OK",
+       "total": 274.3,
+       "team": null,
+       "note": null,
+       "points": 16,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 50,
+       "rank": 16,
+       "status": "OK",
+       "total": 271.9,
+       "team": null,
+       "note": null,
+       "points": 15,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 33,
+       "rank": 16,
+       "status": "OK",
+       "total": 271.9,
+       "team": null,
+       "note": null,
+       "points": 15,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 40,
+       "rank": 18,
+       "status": "OK",
+       "total": 271.4,
+       "team": null,
+       "note": null,
+       "points": 13,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 8,
+       "rank": 19,
+       "status": "OK",
+       "total": 270.1,
+       "team": null,
+       "note": null,
+       "points": 12,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 32,
+       "rank": 20,
+       "status": "OK",
+       "total": 270.0,
+       "team": null,
+       "note": null,
+       "points": 11,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 22,
+       "rank": 21,
+       "status": "OK",
+       "total": 268.4,
+       "team": null,
+       "note": null,
+       "points": 10,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 27,
+       "rank": 22,
+       "status": "OK",
+       "total": 266.4,
+       "team": null,
+       "note": null,
+       "points": 9,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 29,
+       "rank": 23,
+       "status": "OK",
+       "total": 265.1,
+       "team": null,
+       "note": null,
+       "points": 8,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 21,
+       "rank": 24,
+       "status": "OK",
+       "total": 263.7,
+       "team": null,
+       "note": null,
+       "points": 7,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 15,
+       "rank": 25,
+       "status": "OK",
+       "total": 263.6,
+       "team": null,
+       "note": null,
+       "points": 6,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 36,
+       "rank": 26,
+       "status": "OK",
+       "total": 263.5,
+       "team": null,
+       "note": null,
+       "points": 5,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 53,
+       "rank": 27,
+       "status": "OK",
+       "total": 262.8,
+       "team": null,
+       "note": null,
+       "points": 4,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 49,
+       "rank": 28,
+       "status": "OK",
+       "total": 262.6,
+       "team": null,
+       "note": null,
+       "points": 3,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 20,
+       "rank": 29,
+       "status": "OK",
+       "total": 261.9,
+       "team": null,
+       "note": null,
+       "points": 2,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 55,
+       "rank": 30,
+       "status": "OK",
+       "total": 259.0,
+       "team": null,
+       "note": null,
+       "points": 1,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 58,
+       "rank": 31,
+       "status": "OK",
+       "total": 127.5,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 5,
+       "rank": 32,
+       "status": "OK",
+       "total": 127.2,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 45,
+       "rank": 33,
+       "status": "OK",
+       "total": 126.8,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 56,
+       "rank": 34,
+       "status": "OK",
+       "total": 126.1,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 28,
+       "rank": 35,
+       "status": "OK",
+       "total": 125.1,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 72,
+       "rank": 36,
+       "status": "OK",
+       "total": 124.8,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 52,
+       "rank": 37,
+       "status": "OK",
+       "total": 124.3,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 47,
+       "rank": 38,
+       "status": "OK",
+       "total": 124.2,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 68,
+       "rank": 39,
+       "status": "OK",
+       "total": 124.1,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 26,
+       "rank": 40,
+       "status": "OK",
+       "total": 123.6,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 44,
+       "rank": 41,
+       "status": "OK",
+       "total": 123.0,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 10,
+       "rank": 42,
+       "status": "OK",
+       "total": 120.6,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 57,
+       "rank": 43,
+       "status": "OK",
+       "total": 120.0,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 54,
+       "rank": 44,
+       "status": "OK",
+       "total": 119.6,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 70,
+       "rank": 45,
+       "status": "OK",
+       "total": 118.7,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 73,
+       "rank": 46,
+       "status": "OK",
+       "total": 116.7,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 34,
+       "rank": 47,
+       "status": "OK",
+       "total": 116.2,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 4,
+       "rank": 48,
+       "status": "OK",
+       "total": 114.7,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 65,
+       "rank": 49,
+       "status": "OK",
+       "total": 108.8,
+       "team": null,
+       "note": null,
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      },
+      {
+       "jumper_id": 31,
+       "rank": null,
+       "status": "DSQ",
+       "total": null,
+       "team": null,
+       "note": "SCE 10",
+       "points": 0,
+       "overridden": false,
+       "override_note": null
+      }
+     ]
+    }
+   ],
+   "picks": {
+    "1": [
+     43,
+     2,
+     55,
+     52,
+     41,
+     60
+    ],
+    "3": [
+     25,
+     8,
+     29,
+     28,
+     61,
+     18
+    ],
+    "4": [
+     19,
+     3,
+     27,
+     21,
+     36,
+     5
+    ],
+    "5": [
+     50,
+     26,
+     56,
+     68,
+     69,
+     4
+    ],
+    "6": [
+     9,
+     51,
+     33,
+     58,
+     10,
+     24
+    ],
+    "7": [
+     7,
+     20,
+     32,
+     47,
+     34,
+     23
+    ],
+    "8": [
+     38,
+     14,
+     49,
+     44,
+     71,
+     72
+    ],
+    "9": [
+     40,
+     37,
+     22,
+     45,
+     65,
+     70
+    ],
+    "10": [
+     1,
+     39,
+     12,
+     15,
+     53,
+     64
+    ],
+    "11": [
+     13,
+     31,
+     73,
+     74,
+     48,
+     54
+    ]
+   },
+   "bonuses": {
+    "4": {
+     "bonus": "BENCH",
+     "gain": 5.0,
+     "returned": false,
+     "returned_override": false
+    },
+    "5": {
+     "bonus": "BENCH",
+     "gain": 0.0,
+     "returned": false,
+     "returned_override": false
+    }
+   },
+   "has_results": true,
+   "counts_general": true,
+   "table": [
+    {
+     "player_id": 10,
+     "place": 1,
+     "points": 205.0,
+     "tiebreak": false,
+     "positions": [
+      2,
+      6,
+      7,
+      8,
+      15,
+      15
+     ]
+    },
+    {
+     "player_id": 8,
+     "place": 2,
+     "points": 196.0,
+     "tiebreak": false,
+     "positions": [
+      1,
+      2,
+      3,
+      7,
+      28,
+      41
+     ]
+    },
+    {
+     "player_id": 7,
+     "place": 3,
+     "points": 164.0,
+     "tiebreak": false,
+     "positions": [
+      1,
+      5,
+      18,
+      20,
+      25,
+      29
+     ]
+    },
+    {
+     "player_id": 1,
+     "place": 4,
+     "points": 151.0,
+     "tiebreak": false,
+     "positions": [
+      3,
+      4,
+      9,
+      17,
+      30,
+      37
+     ]
+    },
+    {
+     "player_id": 4,
+     "place": 5,
+     "points": 146.0,
+     "tiebreak": false,
+     "positions": [
+      10,
+      11,
+      14,
+      14,
+      19,
+      22
+     ]
+    },
+    {
+     "player_id": 9,
+     "place": 6,
+     "points": 145.0,
+     "tiebreak": false,
+     "positions": [
+      5,
+      10,
+      16,
+      18,
+      21,
+      23
+     ]
+    },
+    {
+     "player_id": 6,
+     "place": 7,
+     "points": 140.0,
+     "tiebreak": false,
+     "positions": [
+      6,
+      12,
+      12,
+      13,
+      16,
+      31
+     ]
+    },
+    {
+     "player_id": 3,
+     "place": 8,
+     "points": 125.0,
+     "tiebreak": false,
+     "positions": [
+      4,
+      11,
+      19,
+      20,
+      23,
+      35
+     ]
+    },
+    {
+     "player_id": 11,
+     "place": 9,
+     "points": 92.0,
+     "tiebreak": false,
+     "positions": [
+      8,
+      9,
+      13,
+      24,
+      46
+     ]
+    },
+    {
+     "player_id": 5,
+     "place": 10,
+     "points": 53.0,
+     "tiebreak": false,
+     "positions": [
+      16,
+      22,
+      28,
+      29,
+      33,
+      34
+     ]
+    }
+   ],
+   "totals": {
+    "1": 151.0,
+    "3": 125.0,
+    "4": 146.0,
+    "5": 53.0,
+    "6": 140.0,
+    "7": 164.0,
+    "8": 196.0,
+    "9": 145.0,
+    "10": 205.0,
+    "11": 92.0
+   },
+   "draft_order": {
+    "order": [
+     7,
+     5,
+     1,
+     6,
+     3,
+     9,
+     8,
+     10,
+     4,
+     11
+    ],
+    "source": "odwrócona klasyfikacja weekendu Ruka 26/27",
+    "notes": [],
+    "rounds": null,
+    "based_on": 2
+   }
   }
  ],
  "general": [
   {
-   "player_id": 3,
+   "player_id": 10,
    "place": 1,
-   "points": 397.0,
+   "points": 571.0,
    "tiebreak": false,
    "weekend_places": [
     1,
-    0,
-    0,
-    0,
-    0,
     1,
+    1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -5769,15 +8500,33 @@
    ]
   },
   {
-   "player_id": 10,
+   "player_id": 3,
    "place": 2,
-   "points": 366.0,
+   "points": 522.0,
+   "tiebreak": false,
+   "weekend_places": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "player_id": 8,
+   "place": 3,
+   "points": 492.0,
    "tiebreak": false,
    "weekend_places": [
     0,
     1,
-    1,
     0,
+    2,
     0,
     0,
     0,
@@ -5788,34 +8537,16 @@
   },
   {
    "player_id": 4,
-   "place": 3,
-   "points": 299.0,
-   "tiebreak": false,
-   "weekend_places": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  {
-   "player_id": 8,
    "place": 4,
-   "points": 296.0,
+   "points": 445.0,
    "tiebreak": false,
    "weekend_places": [
     0,
+    1,
     0,
     0,
-    2,
-    0,
-    0,
+    1,
+    1,
     0,
     0,
     0,
@@ -5823,34 +8554,16 @@
    ]
   },
   {
-   "player_id": 5,
+   "player_id": 7,
    "place": 5,
-   "points": 281.0,
+   "points": 364.0,
    "tiebreak": false,
    "weekend_places": [
     0,
     0,
     1,
     0,
-    0,
-    0,
-    0,
-    0,
     1,
-    0
-   ]
-  },
-  {
-   "player_id": 11,
-   "place": 6,
-   "points": 265.0,
-   "tiebreak": false,
-   "weekend_places": [
-    1,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -5860,8 +8573,8 @@
   },
   {
    "player_id": 6,
-   "place": 7,
-   "points": 223.0,
+   "place": 6,
+   "points": 363.0,
    "tiebreak": false,
    "weekend_places": [
     0,
@@ -5870,158 +8583,176 @@
     0,
     0,
     0,
-    2,
+    3,
     0,
     0,
     0
+   ]
+  },
+  {
+   "player_id": 11,
+   "place": 7,
+   "points": 357.0,
+   "tiebreak": true,
+   "weekend_places": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
    "player_id": 9,
    "place": 8,
-   "points": 212.0,
-   "tiebreak": false,
+   "points": 357.0,
+   "tiebreak": true,
    "weekend_places": [
     0,
     0,
     0,
     0,
     1,
-    0,
+    1,
     0,
     1,
     0,
     0
-   ]
-  },
-  {
-   "player_id": 7,
-   "place": 9,
-   "points": 200.0,
-   "tiebreak": false,
-   "weekend_places": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1
    ]
   },
   {
    "player_id": 1,
-   "place": 10,
-   "points": 185.0,
+   "place": 9,
+   "points": 336.0,
    "tiebreak": false,
    "weekend_places": [
     0,
     0,
     0,
-    0,
+    1,
     0,
     0,
     0,
     1,
     1,
     0
+   ]
+  },
+  {
+   "player_id": 5,
+   "place": 10,
+   "points": 334.0,
+   "tiebreak": false,
+   "weekend_places": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "cycles": {},
  "next_draft": {
   "order": [
-   7,
    5,
-   1,
-   6,
+   11,
    3,
+   6,
    9,
-   8,
-   10,
    4,
-   11
+   1,
+   7,
+   8,
+   10
   ],
-  "source": "odwrócona klasyfikacja weekendu Ruka 26/27",
+  "source": "odwrócona klasyfikacja weekendu Wisła 26/27",
   "notes": [],
   "rounds": null,
   "weekend_id": null,
   "weekend_name": "kolejny weekend",
   "snake": [
    [
-    7,
     5,
-    1,
-    6,
-    3,
-    9,
-    8,
-    10,
-    4,
-    11
-   ],
-   [
     11,
-    4,
-    10,
-    8,
-    9,
     3,
     6,
+    9,
+    4,
     1,
-    5,
-    7
-   ],
-   [
     7,
-    5,
-    1,
-    6,
-    3,
-    9,
     8,
-    10,
-    4,
-    11
+    10
    ],
    [
-    11,
-    4,
     10,
     8,
-    9,
-    3,
-    6,
-    1,
-    5,
-    7
-   ],
-   [
     7,
-    5,
     1,
+    4,
+    9,
     6,
     3,
-    9,
-    8,
-    10,
-    4,
-    11
+    11,
+    5
    ],
    [
+    5,
     11,
-    4,
-    10,
-    8,
-    9,
     3,
     6,
+    9,
+    4,
     1,
+    7,
+    8,
+    10
+   ],
+   [
+    10,
+    8,
+    7,
+    1,
+    4,
+    9,
+    6,
+    3,
+    11,
+    5
+   ],
+   [
     5,
-    7
+    11,
+    3,
+    6,
+    9,
+    4,
+    1,
+    7,
+    8,
+    10
+   ],
+   [
+    10,
+    8,
+    7,
+    1,
+    4,
+    9,
+    6,
+    3,
+    11,
+    5
    ]
   ],
   "rounds_known": false
@@ -6063,7 +8794,10 @@
     "status": "available"
    },
    "BENCH": {
-    "status": "available"
+    "status": "used",
+    "weekend_id": 3,
+    "weekend_name": "Wisła 26/27",
+    "gain": 5.0
    }
   },
   "5": {
@@ -6074,7 +8808,10 @@
     "status": "available"
    },
    "BENCH": {
-    "status": "available"
+    "status": "used",
+    "weekend_id": 3,
+    "weekend_name": "Wisła 26/27",
+    "gain": 0.0
    }
   },
   "6": {
